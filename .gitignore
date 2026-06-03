@@ -1,0 +1,11 @@
+# test artifacts (Playwright / screenshots used during development)
+.playwright-mcp/
+play1.png
+play2.png
+play_action.png
+
+# misc
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
